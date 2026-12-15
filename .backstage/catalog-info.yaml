@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: kind-cluster-buildkite-plugin
+  description: Buildkite plugin to create and configure KinD clusters
+  annotations:
+    github.com/project-slug: grid-x/kind-cluster-buildkite-plugin
+spec:
+  type: tool
+  lifecycle: production
+  owner: sre-device-infrastructure-team
