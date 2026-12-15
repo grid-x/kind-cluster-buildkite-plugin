@@ -3,5 +3,6 @@
   "extends": [
     "github>grid-x/renovate-config",
     "github>grid-x/renovate-config//nix/enable"
-  ]
+  ],
+  "forkProcessing": "enabled"
 }
